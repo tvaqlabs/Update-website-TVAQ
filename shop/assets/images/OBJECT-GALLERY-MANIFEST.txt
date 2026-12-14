@@ -1,0 +1,22 @@
+TVAQ — THE OBJECT GALLERY ASSETS
+
+The gallery now uses the eight actual product images supplied for this update.
+Original product photographs and engraved TVAQ marks are preserved without
+logo reconstruction or replacement.
+
+Matte Black — four views, in display order:
+1. object-black-01-closed.jpg — primary closed-case view
+2. object-black-02-open.jpg — open-case view
+3. object-black-03-front-angle.jpg — front-angle view
+4. object-black-04-side-profile.jpg — side-profile view
+
+Mirror Silver — four views, in display order:
+1. object-silver-01-closed.jpg — primary closed-case view
+2. object-silver-02-open.jpg — open-case view
+3. object-silver-03-front-angle.jpg — front-angle view
+4. object-silver-04-side-profile.jpg — side-profile view
+
+The same gallery controls are used in the hardware feature section and the
+product detail popup. Switching finish resets the gallery to that finish's
+primary closed-case image. Previous / Next controls cycle through all four
+views for the selected finish.

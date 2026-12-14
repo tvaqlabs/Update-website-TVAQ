@@ -1,0 +1,21 @@
+TVAQ SHOP IMAGE ASSETS
+
+THE OBJECT VARIANTS
+object-matte-black.jpg — matte-black TVAQ case, clean closed-case packshot cropped from the supplied product reference.
+object-mirror-silver.jpg — generated mirror-silver TVAQ case product visual for the selectable chrome finish.
+
+OTHER PRODUCT AND EDITORIAL IMAGES
+case-open-reference.jpg — supplied open case reference.
+case-black-closed.jpg — supplied matte-black case on wood.
+case-black-mirror-comparison.jpg — supplied black and mirror finish comparison.
+refill-tin-top.jpg — supplied refill tin top view.
+refill-ingredient-stilllife.jpg — refill with citrus, jasmine and wood still-life.
+occasion-office.jpg — generated office occasion visual.
+occasion-gym.jpg — generated gym/active occasion visual.
+occasion-intimate.jpg — generated intimate occasion visual.
+occasion-date.jpg — generated date/evening occasion visual.
+explorer-concept-reference.jpg — TVAQ Signature Explorer concept reference.
+refill-tin-reference.webp — original supplied refill tin image.
+
+object-feature-black.jpg — cropped matte-black case group from supplied THE OBJECT reference image.
+object-feature-silver.jpg — cropped mirror-silver case group from supplied THE OBJECT reference image.

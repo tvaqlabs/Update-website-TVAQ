@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/x-icon" href="../favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+
+  <meta name="description" content="TVAQ — a modular solid fragrance experience for every moment.">
+  <title>Shop TVAQ — Fragrance, Reengineered.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="wordmark" href="../index.html" aria-label="Return to the TVAQ story"><img src="../images/logo-black.png" alt="TVAQ" /></a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a class="active" href="#collection">Shop</a><a href="#explorer">Signature Explorer</a><a href="#refills">Refills</a><a href="#object">The Object</a><a href="#about">About</a>
+  </nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="searchToggle" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 5 5"/></svg></button>
+    <button class="icon-btn" id="accountBtn" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4.5 21c.5-4.1 3.2-6.5 7.5-6.5s7 2.4 7.5 6.5"/></svg></button>
+    <button class="icon-btn bag-button" id="bagBtn" aria-label="Shopping bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span id="bagCount">0</span></button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  </div>
+</header>
+
+<div class="search-strip" id="searchStrip"><input id="searchInput" type="search" placeholder="Search fragrances, products or occasions…"><button id="closeSearch">Close</button></div>
+
+<main>
+<section class="hero">
+  <img src="assets/images/case-open-reference.jpg" alt="TVAQ matte black metal fragrance case shown open">
+  <div class="hero-copy">
+    <p class="eyebrow">SHOP TVAQ</p>
+    <h1>THE OBJECT.<br>THE FRAGRANCES.<br>YOUR COLLECTION.</h1>
+    <p>A pocket-sized solid fragrance ritual. Choose a scent for the moment, keep the case, and refill when you are ready.</p>
+    <div class="hero-actions"><a class="button button-dark" href="#collection">Find your fragrance <span>↗</span></a><a class="hero-secondary" href="#object">Meet The Object</a></div>
+  </div>
+</section>
+
+<div class="decision-strip" aria-label="TVAQ product essentials"><span>Solid fragrance</span><i></i><span>3g refill format</span><i></i><span>Reusable metal case</span><i></i><span>Choose by occasion</span></div>
+
+<section class="occasion-section" aria-label="Shop by occasion">
+  <a class="occasion-card" href="#collection" data-occasion="office"><img src="assets/images/occasion-office.jpg" alt=""><span class="occasion-shade"></span><span class="occasion-copy"><strong>DAILY / OFFICE</strong><small>A composed, all-day companion.</small><i>→</i></span></a>
+  <a class="occasion-card" href="#collection" data-occasion="gym"><img src="assets/images/occasion-gym.jpg" alt=""><span class="occasion-shade"></span><span class="occasion-copy"><strong>GYM / ACTIVE</strong><small>Fresh, clean and effortless.</small><i>→</i></span></a>
+  <a class="occasion-card" href="#collection" data-occasion="intimate"><img src="assets/images/occasion-intimate.jpg" alt=""><span class="occasion-shade"></span><span class="occasion-copy"><strong>INTIMATE</strong><small>Close, subtle and personal.</small><i>→</i></span></a>
+  <a class="occasion-card" href="#collection" data-occasion="date"><img src="assets/images/occasion-date.jpg" alt=""><span class="occasion-shade"></span><span class="occasion-copy"><strong>DATE / EVENING</strong><small>More expressive and memorable.</small><i>→</i></span></a>
+</section>
+
+<section class="object-section" id="object">
+  <div class="numbered-heading"><p class="eyebrow">01 — THE HARDWARE</p><h2>The Object</h2><p>One precision metal case. Keep it for life, renew the scent whenever you like.</p></div>
+  <div class="object-feature">
+    <div class="object-photo object-gallery" aria-label="The Object product image gallery">
+      <img id="objectFeatureImage" src="assets/images/object-black-01-open.jpg" alt="TVAQ matte black solid metal fragrance case, open view">
+      <button class="gallery-arrow gallery-prev" type="button" id="objectGalleryPrev" aria-label="Previous product image">‹</button>
+      <button class="gallery-arrow gallery-next" type="button" id="objectGalleryNext" aria-label="Next product image">›</button>
+      <span class="gallery-count" id="objectGalleryCount" aria-live="polite">01 / 05</span>
+    </div>
+    <div class="object-copy">
+      <p class="eyebrow terracotta-eyebrow">SOLID METAL CASE</p>
+      <h2>THE OBJECT</h2>
+      <p>Machined metal. Swivel lid on a metal pin. Magnetic refill drop-in.</p>
+      <div class="finish-row" aria-label="Choose your object finish">
+        <span>Choose your finish</span>
+        <button type="button" class="swatch black active" data-feature-finish="Matte Black" aria-label="Matte Black" aria-pressed="true"></button>
+        <button type="button" class="swatch silver" data-feature-finish="Mirror Silver" aria-label="Mirror Silver" aria-pressed="false"></button>
+        <span id="finishName">Matte Black</span>
+      </div>
+      <div class="object-price-line"><strong>From ₹1,499</strong><del>Case only</del></div>
+      <p class="starter-kit-note">Starter Kit with any refill: ₹2,199 <span>Save ₹90</span></p>
+      <button type="button" class="choose-object-btn" data-view="object">CHOOSE YOUR OBJECT</button>
+    </div>
+  </div>
+</section>
+
+<section class="start-here-section" aria-labelledby="startHereTitle">
+  <div class="start-here-heading"><p class="eyebrow terracotta-eyebrow">A BETTER WAY TO BEGIN</p><h2 id="startHereTitle">Where would you like to start?</h2><p>Choose the path that matches what you need today.</p></div>
+  <div class="start-here-grid">
+    <a class="start-path" href="#explorer"><span class="path-number">01</span><strong>New to solid fragrance?</strong><span>Explore four 3g scent directions before choosing your favourite.</span><b>Discover the Explorer ↗</b></a>
+    <a class="start-path" href="#object"><span class="path-number">02</span><strong>Want the complete experience?</strong><span>Choose your metal case and pair it with a 3g fragrance refill.</span><b>Build your starter kit ↗</b></a>
+    <a class="start-path" href="#collection"><span class="path-number">03</span><strong>Already have The Object?</strong><span>Go straight to the fragrance that fits your next moment.</span><b>Shop the refills ↗</b></a>
+  </div>
+</section>
+
+<section class="catalogue-wrap" id="collection">
+  <div class="toolbar">
+    <div class="filters" role="group" aria-label="Filter fragrances">
+      <button class="filter-chip selected" data-filter="all">All Fragrances</button>
+      <button class="filter-chip" data-filter="office">Daily / Office</button>
+      <button class="filter-chip" data-filter="gym">Gym / Active</button>
+      <button class="filter-chip" data-filter="intimate">Intimate</button>
+      <button class="filter-chip" data-filter="date">Date / Evening</button>
+    </div>
+    <label class="sort-label">Sort by:
+      <select id="sortSelect"><option value="popular">Popular</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="az">Name: A–Z</option></select>
+    </label>
+  </div>
+  <div class="section-heading"><p class="eyebrow">02 — THE FRAGRANCES</p><h2>THE COLLECTION</h2><p class="muted">Fragrances for the different sides of you. Choose by occasion, or find your own signature.</p></div>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="explorer-section" id="explorer">
+  <div class="numbered-heading"><p class="eyebrow">03 — TRY BEFORE YOU COMMIT</p><h2>The Signature Explorer</h2><p>Four fragrances. More than one you.</p></div>
+  <div class="explorer-feature">
+    <div class="explorer-copy"><p class="eyebrow terracotta-eyebrow">YOUR FIRST TVAQ DISCOVERY</p><h2>FIND YOUR FOUR.<br>FIND YOURSELF.</h2><p>Explore four individual 3g solid fragrances, each designed for a different side of your day. A considered way to discover the scents you want to keep close.</p>
+      <div class="explorer-scent-grid">
+        <div><b>01</b><strong>Clarity</strong><small>Citrus · Aromatic greens</small><span>Daily / Office</span></div>
+        <div><b>02</b><strong>Reset</strong><small>Citrus · Cool herbs</small><span>Gym / Active</span></div>
+        <div><b>03</b><strong>Close</strong><small>Soft florals · Skin musk</small><span>Intimate</span></div>
+        <div><b>04</b><strong>After Hours</strong><small>Amber · Smooth woods</small><span>Date / Evening</span></div>
+      </div>
+      <div class="explorer-price-row"><strong>₹2,990</strong><span>4 × 3g fragrances</span></div>
+      <button type="button" class="button button-dark" data-view="explorer">Choose your Signature Explorer ↗</button>
+    </div>
+    <img src="assets/images/explorer-concept-reference.jpg" alt="TVAQ Signature Explorer discovery set with four solid fragrance refills">
+  </div>
+</section>
+
+<section class="faq-section" id="buying-help">
+  <div class="faq-heading"><p class="eyebrow terracotta-eyebrow">GOOD TO KNOW</p><h2>Before you choose</h2><p>Clear answers to help you find the right starting point.</p></div>
+  <div class="faq-list">
+    <details><summary>What is The Object?</summary><p>The Object is TVAQ's reusable solid-fragrance metal case. It has a circular swivel lid and a drop-in space for the oval refill tin.</p></details>
+    <details><summary>What is included in a refill?</summary><p>Each fragrance refill is planned as a 3g solid perfume tin. Choose a fragrance by occasion, scent direction and intensity.</p></details>
+    <details><summary>Should I buy the case or the Signature Explorer first?</summary><p>If you already know you want a portable fragrance case, start with The Object and a refill. If you would rather explore the four scent directions first, start with the Signature Explorer.</p></details>
+    <details><summary>How do I choose a fragrance?</summary><p>Start with the moment: Clarity for daily / office, Reset for gym / active, Close for intimate moments, or After Hours for date / evening. These are concept scent directions; final fragrance notes and performance will be confirmed before launch.</p></details>
+    <details><summary>What does the intensity indicator mean?</summary><p>It is a simple guide to the intended scent presence of each concept profile, from softer and closer-wearing to more expressive. It is not a measured performance claim; final intensity will need to be evaluated on the finished formulas.</p></details>
+    <details><summary>How do I apply a solid perfume?</summary><p>Use a fingertip to pick up a small amount and apply to pulse points. The final usage directions will be confirmed with the finished formula and packaging.</p></details>
+    <details><summary>Are the prices and product specifications final?</summary><p>This is a concept storefront. Final formulas, ingredients, performance, delivery, returns and order terms must be confirmed before live sales begin.</p></details>
+  </div>
+</section>
+
+<section class="refill-banner" id="refills">
+  <img src="assets/images/refill-ingredient-stilllife.jpg" alt="TVAQ solid fragrance refill with citrus, botanicals and wood">
+  <div class="refill-banner-copy"><p class="eyebrow">THE REFILL SYSTEM</p><h2>SIMPLE. SUSTAINABLE.<br>ALWAYS YOURS.</h2><p>Keep the object. Renew the fragrance.</p><a href="#collection" class="text-link" data-jump-filter="all">Explore refills ↗</a></div>
+  <div class="refill-points"><div><b>↻</b><span><strong>Refillable</strong><small>Longer use, less waste.</small></span></div><div><b>◇</b><span><strong>Designed to travel</strong><small>Compact and considered.</small></span></div><div><b>∞</b><span><strong>Made for rotation</strong><small>Change the scent, keep the case.</small></span></div></div>
+</section>
+
+<section class="promise-strip" id="about"><div><b>01</b><strong>Considered design</strong><small>An object made to stay.</small></div><div><b>02</b><strong>Fragrance freedom</strong><small>Choose a scent for the moment.</small></div><div><b>03</b><strong>Refill, repeat</strong><small>Renew the fragrance, not the case.</small></div></section>
+</main>
+
+<footer><a class="wordmark" href="../index.html" aria-label="Return to the TVAQ story"><img src="../images/logo-black.png" alt="TVAQ" /></a><span>FRAGRANCE, REENGINEERED.</span><small>Concept storefront · Product names, prices and scent profiles are illustrative and subject to final launch confirmation.</small></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="bagDrawer" aria-label="Shopping bag"><div class="drawer-head"><h3>Your bag <span id="drawerCount">(0)</span></h3><button class="close-btn" data-close>×</button></div><div id="bagItems" class="bag-items"><p class="empty-bag">Your bag is waiting for something good.</p></div><div class="drawer-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">₹0</strong></div><p class="fine-print">Guest checkout is available — no account required. Shipping, taxes and delivery details must be confirmed at checkout.</p><button class="button button-dark full" id="checkoutBtn">Continue to checkout</button></div></aside>
+
+<div class="modal" id="productModal" role="dialog" aria-modal="true" aria-label="Product details"><button class="close-btn modal-close" data-close>×</button><div id="modalContent"></div></div>
+<div class="modal small-modal" id="accountModal" role="dialog" aria-modal="true" aria-label="Account options"><button class="close-btn modal-close" data-close>×</button><p class="eyebrow">WELCOME TO TVAQ</p><h2>Your fragrance, your account.</h2><p>Sign in to view orders and save your collection, or continue as a guest at checkout.</p><button class="button button-dark full" id="signInMock">Continue with email</button><button class="button button-outline full" data-close>Continue browsing</button></div>
+<div class="modal small-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Checkout preview"><button class="close-btn modal-close" data-close>×</button><p class="eyebrow">CHECKOUT PREVIEW</p><h2>How would you like to continue?</h2><p>This demo storefront does not process payments or create orders.</p><button class="button button-dark full" id="guestCheckout">Continue as guest</button><button class="button button-outline full" id="loginCheckout">Sign in / Create account</button><p class="fine-print">Connect your ecommerce platform and payment gateway before accepting live orders.</p></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="main.js"></script>
+</body></html>

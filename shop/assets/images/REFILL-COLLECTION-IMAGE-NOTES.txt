@@ -1,0 +1,20 @@
+TVAQ REFILL COLLECTION IMAGE UPDATE
+
+Office / Clarity:
+- Existing office refill-tin still life retained as supplied.
+
+Gym / Reset:
+- Updated to show an open silver oval refill tin with ivory solid fragrance.
+- Fitness towel, dark slate, bottle and dumbbell setting retained in the new visual.
+
+Intimate / Close:
+- Updated to show the same open silver oval refill-tin style.
+- Soft satin and jasmine setting retained.
+
+Date / After Hours:
+- Updated to show the same open silver oval refill-tin style.
+- Warm candlelight, dark marble and glass setting retained.
+
+The three updated image assets replace the previous solid-metal-case lifestyle images.
+Existing product card markup, details, prices, intensity meters, filters and “Let's refill”
+actions remain unchanged.
